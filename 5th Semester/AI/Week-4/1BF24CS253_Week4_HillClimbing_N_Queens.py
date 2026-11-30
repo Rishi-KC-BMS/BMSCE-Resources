@@ -126,6 +126,7 @@ print("Final Cost:", calculate_cost(solution))
 # Iteration: 3
 # Current State: [1, 3, 0, 2]
 # Current Cost: 0
+print("Rishi Kumar Chourasia 1BF24CS253")
 
 # Goal State Reached!
 
