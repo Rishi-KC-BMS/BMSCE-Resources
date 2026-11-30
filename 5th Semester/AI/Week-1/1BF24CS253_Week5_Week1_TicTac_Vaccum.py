@@ -220,89 +220,89 @@ else:
     print("Game is a Draw!")
 
 #Output
-Choose X or O: X
+# Choose X or O: X
 
-  |   |  
---+---+--
-  |   |  
---+---+--
-  |   |  
+#   |   |  
+# --+---+--
+#   |   |  
+# --+---+--
+#   |   |  
 
-Enter position (1-9): 1
+# Enter position (1-9): 1
 
-X |   |  
---+---+--
-  |   |  
---+---+--
-  |   |  
+# X |   |  
+# --+---+--
+#   |   |  
+# --+---+--
+#   |   |  
 
-Computer chose: 7
+# Computer chose: 7
 
-X |   |  
---+---+--
-  |   |  
---+---+--
-O |   |  
+# X |   |  
+# --+---+--
+#   |   |  
+# --+---+--
+# O |   |  
 
-Enter position (1-9): 5
+# Enter position (1-9): 5
 
-X |   |  
---+---+--
-  | X |  
---+---+--
-O |   |  
+# X |   |  
+# --+---+--
+#   | X |  
+# --+---+--
+# O |   |  
 
-Computer chose: 9
+# Computer chose: 9
 
-X |   |  
---+---+--
-  | X |  
---+---+--
-O |   | O
+# X |   |  
+# --+---+--
+#   | X |  
+# --+---+--
+# O |   | O
 
-Enter position (1-9): 8
+# Enter position (1-9): 8
 
-X |   |  
---+---+--
-  | X |  
---+---+--
-O | X | O
+# X |   |  
+# --+---+--
+#   | X |  
+# --+---+--
+# O | X | O
 
-Computer chose: 2
+# Computer chose: 2
 
-X | O |  
---+---+--
-  | X |  
---+---+--
-O | X | O
+# X | O |  
+# --+---+--
+#   | X |  
+# --+---+--
+# O | X | O
 
-Enter position (1-9): 3
+# Enter position (1-9): 3
 
-X | O | X
---+---+--
-  | X |  
---+---+--
-O | X | O
+# X | O | X
+# --+---+--
+#   | X |  
+# --+---+--
+# O | X | O
 
-Computer chose: 6
+# Computer chose: 6
 
-X | O | X
---+---+--
-  | X | O
---+---+--
-O | X | O
+# X | O | X
+# --+---+--
+#   | X | O
+# --+---+--
+# O | X | O
 
-Enter position (1-9): 4
+# Enter position (1-9): 4
 
-X | O | X
---+---+--
-X | X | O
---+---+--
-O | X | O
+# X | O | X
+# --+---+--
+# X | X | O
+# --+---+--
+# O | X | O
 
-Game is a Draw!
+# Game is a Draw!
 
 
 
-Rishi Kumar Chourasia 1BF24CS253
+print("Rishi Kumar Chourasia 1BF24CS253")
 
