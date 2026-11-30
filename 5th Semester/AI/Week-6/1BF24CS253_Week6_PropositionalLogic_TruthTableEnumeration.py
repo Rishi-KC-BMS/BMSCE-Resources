@@ -76,3 +76,4 @@ print("iv) KB entails Q -> R:",
 # ii) KB entails R: True
 # iii) KB entails R -> P: False
 # iv) KB entails Q -> R: True
+print("Rishi Kumar Chourasia 1BF24CS253")
