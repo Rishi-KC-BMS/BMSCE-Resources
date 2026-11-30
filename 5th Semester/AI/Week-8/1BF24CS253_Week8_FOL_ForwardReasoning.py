@@ -104,6 +104,7 @@ else:
 
 # New facts derived:
 # ('Criminal', 'Robert')
+print("Rishi Kumar Chourasia 1BF24CS253")
 
 # ================================
 # GOAL: Criminal(Robert)
