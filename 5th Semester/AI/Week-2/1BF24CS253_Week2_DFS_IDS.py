@@ -105,3 +105,5 @@ if __name__ == "__main__":
         for step_idx, state in enumerate(ids_path):
             print(f"Step {step_idx}:")
             print_board(state)
+
+print("Rishi Kumar Chourasia 1BF24CS253")
