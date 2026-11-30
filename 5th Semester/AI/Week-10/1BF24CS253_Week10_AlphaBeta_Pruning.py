@@ -96,3 +96,4 @@ print("\nOptimal Value:", result)
 
 # Optimal Value: 10
 
+print("Rishi Kumar Chourasia 1BF24CS253")
