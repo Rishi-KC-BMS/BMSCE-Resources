@@ -93,3 +93,4 @@ print("Hence, John likes peanuts is PROVED.")
 
 # SUCCESS: Empty clause obtained!
 # Hence, John likes peanuts is PROVED.
+print("Rishi Kumar Chourasia 1BF24CS253")
